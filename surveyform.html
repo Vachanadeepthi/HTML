@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Survey</title>
+</head>
+<body>
+
+  <h1 id="title">Course Feedback Survey</h1>
+
+  <p id="description">
+    This survey helps us understand your learning preferences. Please answer honestly.
+  </p>
+
+  <form id="survey-form">
+
+    <label id="name-label" for="name">Name:</label><br>
+    <input 
+      type="text" 
+      id="name" 
+      placeholder="Enter your name" 
+      required
+    ><br><br>
+
+    <label id="email-label" for="email">Email:</label><br>
+    <input 
+      type="email" 
+      id="email" 
+      placeholder="Enter your email" 
+      required
+    ><br><br>
+
+    <label id="number-label" for="number">Age:</label><br>
+    <input 
+      type="number" 
+      id="number" 
+      placeholder="Enter your age" 
+      min="10" 
+      max="60"
+    ><br><br>
+
+    <label for="dropdown">Which subject do you like most?</label><br>
+    <select id="dropdown">
+      <option value="math">Mathematics</option>
+      <option value="science">Science</option>
+      <option value="computer">Computer Science</option>
+    </select><br><br>
+
+    <p>How did you hear about us?</p>
+    <input type="radio" name="source" value="friends"> Friends<br>
+    <input type="radio" name="source" value="social"> Social Media<br><br>
+
+    <p>Which topics are you interested in? (Select all that apply)</p>
+    <input type="checkbox" value="html"> HTML<br>
+    <input type="checkbox" value="css"> CSS<br>
+    <input type="checkbox" value="js"> JavaScript<br><br>
+
+    <label for="comments">Additional Comments:</label><br>
+    <textarea id="comments" rows="4" cols="40" placeholder="Enter your comments here..."></textarea><br><br>
+
+    <button id="submit" type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
