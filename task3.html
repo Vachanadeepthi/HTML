@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+        <label for="downdrop">Select Course:</label><br>
+        <select id="downdrop">
+            <option value="FSD">Full Stack Development</option>
+            <option value="TNT">Transform Numerical Techniques</option>
+            <option value="DAA">Data Analysis and Algorithms</option>
+        </select>
+        <br><br>
+        <h2>Gender:</h2>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <h2>Hobbies:</h2>
+        <input type="radio" id="reading" name="hobbies" value="reading">
+        <label for="reading">Reading</label><br>
+        <input type="radio" id="coding" name="hobbies" value="coding">
+        <label for="coding">Coding</label><br>
+        <input type="radio" id="sports" name="hobbies" value="sports">
+        <label for="sports">Sports</label><br><br>
+
+        <label for="comments">About Yourself:</label><br>
+        <textarea id="comments"  rows="4" cols="40" placeholder="About yourself..."></textarea><br><br>
+        
+        <button id="submit" value="submit">Submit</button>
+    </form>
+</body>
+</html>
